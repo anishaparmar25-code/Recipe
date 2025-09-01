@@ -1,0 +1,108 @@
+*{
+    margin: 0px;
+    padding: opx;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+header{
+   padding: 40px;
+   font-size: 30px;
+    color: black;
+    text-align: center;
+    background-color: rgb(119, 168, 168);
+}
+footer{
+    padding: 80px;
+   font-size: 30px;
+    color: black;
+    text-align: center;
+    background-color:rgb(119, 168, 168);
+}
+ .pop img{
+    width: 200px;
+    height: 200px;
+ }
+ .pop{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    
+ }
+ .recipe{
+border: 2px solid beige;
+margin: 20px;
+padding: 20px;
+border-radius: 25px;
+ }
+ .fix{
+    border: 2px solid beige;
+margin: 20px;
+
+border-radius: 25px;
+padding-left: -5px;
+padding-right: -5px;
+
+ }
+ h2{
+    margin-top: 30px;
+    font-size: 50px;
+ }
+ #toggle{
+    display: none;
+ }
+
+.my{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.my .slide{
+    width: 50px;
+    height: 25px;
+    background-color:beige;
+    border-radius: 25px;
+    position: relative;
+}
+.my .slide::before{
+    content: "";
+    position: absolute;
+    width: 21px;
+    height: 21px;
+    background-color: rgb(5, 5, 5);
+    border-radius: 50%;
+    top:2px;
+    left: 2px;
+
+}
+#toggle:checked + header .my .slide::before{
+    transform: translateX(25px);
+}
+#toggle:checked ~ main{
+    background-color: rgb(2, 2, 2);
+    color:rgb(250, 245, 245);
+
+}
+#toggle:checked ~ header{
+    background-color: black;
+    color:rgb(250, 245, 245);
+
+}
+#toggle:checked ~ footer{
+    background-color: black;
+    color:rgb(252, 249, 249);
+
+}
+
+.footer{
+    border: 2px solid beige;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.recipe:hover{
+    transform: scale(1.05);
+    background-color:rgb(119, 168, 168);
+}
+.image{
+
+    text-align: center;
+}
